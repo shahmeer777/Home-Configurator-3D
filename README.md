@@ -1,10 +1,12 @@
 # Home Configurator 3D
 
+### [▶ Live demo: home-configurator-3d.vercel.app](https://home-configurator-3d.vercel.app)
+
 **Design a home in 3D, room by room, then download a free PDF plan for your builder or interior designer.**
 
 Make It Home runs entirely in the browser. There is no account, no server and no AI.
 
-![House overview in Make It Home](docs/home.jpg)
+[![House overview in Make It Home](docs/home.jpg)](https://home-configurator-3d.vercel.app)
 
 ## What you can do
 
