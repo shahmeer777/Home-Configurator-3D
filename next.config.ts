@@ -8,6 +8,8 @@ const root=existsSync(join(here,"node_modules/next"))?here:join(here,"..");
 
 const config: NextConfig = {
   output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
   devIndicators: false,
   turbopack: { root },
 };

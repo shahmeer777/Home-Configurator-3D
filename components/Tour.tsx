@@ -4,11 +4,13 @@ import {useCallback,useEffect,useRef,useState,type CSSProperties,type PointerEve
 import {ArrowLeft,ArrowRight,RotateCcw,Focus,Undo2,Redo2,Droplets,Check,Plus} from "lucide-react";
 import {front,clamp,useBath} from "../lib/bathroom";
 import client from "../content/client.json";
-import Preloader,{HouseMark} from "./Preloader";
+import Preloader from "./Preloader";
+import HouseMark from "./HouseMark";
 import Walkthrough,{go} from "./Walkthrough";
 import {useDesign} from "../lib/home/finishes";
 import {useTour} from "../lib/timeline";
 import {keepSaved} from "../lib/plan/store";
+import SiteLinks from "./SiteLinks";
 import Plan,{PlanButton} from "./Plan";
 const World=dynamic(()=>import("./world/World"),{ssr:false});
 
@@ -151,6 +153,7 @@ export default function Tour(){
       <a className="skip" href="#controls">Skip to rooms</a>
       <header>
         <button className="brand" aria-label="House overview" onClick={()=>go(0)}><HouseMark/>{client.name}</button>
+        <SiteLinks/>
         <PlanButton onOpen={plan}/>
       </header>
       <Walkthrough active={!preview&&!loading&&!planning} onPreview={open}/>
