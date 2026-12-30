@@ -1,0 +1,70 @@
+{
+  "reports": [
+    {
+      "name": "1920-fast",
+      "ms": 1228,
+      "plates": 7,
+      "introFps": 54,
+      "first": 594784,
+      "total": 2410016,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 58.4,
+      "calls": 7,
+      "triangles": 20554,
+      "returnMs": 124
+    },
+    {
+      "name": "1366-fast",
+      "ms": 1207,
+      "plates": 7,
+      "introFps": 57,
+      "first": 594784,
+      "total": 2410016,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 60,
+      "calls": 7,
+      "triangles": 20554,
+      "returnMs": 115
+    },
+    {
+      "name": "1440-fast",
+      "ms": 1257,
+      "plates": 7,
+      "introFps": 57,
+      "first": 594784,
+      "total": 2410016,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 60,
+      "calls": 7,
+      "triangles": 20554,
+      "returnMs": 143
+    },
+    {
+      "name": "390-phone",
+      "ms": 1223,
+      "plates": 7,
+      "introFps": 56,
+      "first": 594784,
+      "total": 724630,
+      "returnMs": 92
+    },
+    {
+      "name": "1366-slow",
+      "ms": 3371,
+      "plates": 7,
+      "introFps": 60,
+      "first": 594784,
+      "returnMs": 1021
+    },
+    {
+      "name": "1440-reduce",
+      "ms": 306,
+      "plates": 1,
+      "introFps": 30,
+      "first": 379282,
+      "total": 2194514,
+      "returnMs": 123
+    }
+  ],
+  "errors": []
+}

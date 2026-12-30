@@ -1,0 +1,42 @@
+{
+  "name": "make-it-home",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app components lib tests",
+    "test": "vitest run",
+    "check": "node tests/browser.mjs",
+    "bench": "node tests/bench.mjs",
+    "start": "node tests/preview.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@fontsource/fraunces": "latest",
+    "@fontsource/hanken-grotesk": "latest",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "lucide-react": "latest",
+    "motion": "15.0.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^24",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "latest",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "serve-handler": "latest",
+    "typescript": "~6.0.0",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "reports": [
+    {
+      "home": 749788,
+      "total": 4187438,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 56.52333275459613,
+      "calls": 7,
+      "triangles": 20554,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "home": 749788,
+      "total": 2434025,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 59.59249239640198,
+      "calls": 7,
+      "triangles": 20554,
+      "size": [
+        1366,
+        768
+      ]
+    },
+    {
+      "home": 749788,
+      "total": 2434025,
+      "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "fps": 59.99636385673596,
+      "calls": 7,
+      "triangles": 20554,
+      "size": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "errors": []
+}

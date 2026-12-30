@@ -1,0 +1,17 @@
+{
+  "start": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bytes": 735429,
+    "fcp": 236
+  },
+  "transform": {
+    "calls": 45,
+    "triangles": 110910,
+    "fps": 56.87335275350256,
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "errors": []
+}

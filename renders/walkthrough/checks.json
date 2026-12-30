@@ -1,0 +1,73 @@
+{
+  "hardware": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bytes": 1825136,
+    "uncompressedBytes": 2911479,
+    "rooms": [
+      [
+        "home.webp",
+        184014
+      ],
+      [
+        "home.webp",
+        0
+      ],
+      [
+        "bath.webp",
+        371144
+      ],
+      [
+        "before.webp",
+        368544
+      ],
+      [
+        "after.webp",
+        382982
+      ]
+    ],
+    "calls": 7,
+    "triangles": 16588,
+    "frames": 293,
+    "fps": 57.626650352272506,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "firstContentfulPaint": 256
+  },
+  "tour": {
+    "calls": 36,
+    "triangles": 118102,
+    "stages": [
+      0,
+      8,
+      12.5,
+      17.3,
+      21.4,
+      25.6,
+      30.8,
+      34,
+      37
+    ],
+    "fps": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "drawingBuffer": [
+      1920,
+      1080
+    ]
+  },
+  "walk": {
+    "wall": 5.3314,
+    "x": 7.2348,
+    "extraBytes": 1702347
+  },
+  "errors": []
+}

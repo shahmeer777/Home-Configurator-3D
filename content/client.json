@@ -1,0 +1,9 @@
+{
+  "name":"Make It Home",
+  "headline":"Design the home you want.",
+  "intro":"Explore six rooms in 3D and try colors and finishes in your home.",
+  "action":"Start designing",
+  "note":"For planning only. Confirm measurements, products and prices with a professional.",
+  "accent":"#FFBD73",
+  "rooms":["Entrance","Living room","Kitchen","Hallway","Bedroom","Bathroom"]
+}

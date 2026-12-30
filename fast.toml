@@ -1,0 +1,11 @@
+[[workload]]
+name = "main"
+run = [ "npm", "--silent", "run", "bench" ]
+
+[checks]
+typecheck = [ "npm", "--silent", "run", "typecheck" ]
+test = [ "npm", "--silent", "run", "test" ]
+
+[proof]
+runs = 7
+min_gain = "3%"

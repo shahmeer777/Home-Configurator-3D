@@ -1,0 +1,46 @@
+{
+  "hardware": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bytes": 2994834,
+    "rooms": [
+      [
+        "home.webp",
+        184014
+      ],
+      [
+        "home.webp",
+        0
+      ],
+      [
+        "home.webp",
+        0
+      ],
+      [
+        "hall.webp",
+        108628
+      ],
+      [
+        "bath.webp",
+        371144
+      ],
+      [
+        "before.webp",
+        368544
+      ],
+      [
+        "after.webp",
+        382982
+      ]
+    ],
+    "calls": 7,
+    "triangles": 16588,
+    "frames": 289,
+    "fps": 57.02292796895418,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "firstContentfulPaint": 332
+  },
+  "errors": []
+}
